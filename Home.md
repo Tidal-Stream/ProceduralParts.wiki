@@ -7,17 +7,17 @@ Take a look at this spreadsheet: https://github.com/Swamp-Ig/ProceduralParts/blo
 That's what I've used to do all the calculations.
 
 The columns to look at are: 
-Mass - which is the tank's dry mass as copied directly from its config file.
-Liq/Ox - the number of units of fuel as per the config file
+**Mass** - which is the tank's dry mass as copied directly from its config file.
+**Liq/Ox** - the number of units of fuel as per the config file
 
-Vol - this is calculated in one of two ways, see below. 
-T/m^3 - The dry mass of the tank per unit volume - the dry density. This becomes dryDensity in the config file.
+**Vol** - this is calculated in one of two ways, see below. 
+**T/m^3** - The dry mass of the tank per unit volume - the dry density. This becomes dryDensity in the config file.
 
-Fuel/T  - Fuel per ton of dry mass. You'll note this is a constant for almost all of the mixed fuel tanks, and the liquid fuel tanks. This becomes unitsPerT in the config file
-Liq/m^3 - the amount of fuel per volume. You can use this as unitsPerKL in the config file, but I don't because it's not consistent between tanks.
+**Fuel/T**  - Fuel per ton of dry mass. You'll note this is a constant for almost all of the mixed fuel tanks, and the liquid fuel tanks. This becomes unitsPerT in the config file
+**Liq/m^3** - the amount of fuel per volume. You can use this as unitsPerKL in the config file, but I don't because it's not consistent between tanks.
 
 
-Fuel/T is the most 'fair' one to use really, because that gives you a constant payload fraction for your tanks. This means there's no size advantage between having one huge tank, or a whole bunch of little ones. (not that this is *not* the case in stock for RCS tanks, it's better in the game to have 2x FL-R10 than one FL-R25, which is pretty daft, but given what RCS is used for that doesn't matter too much). 
+**Fuel/T** is the most 'fair' one to use really, because that gives you a constant payload fraction for your tanks. This means there's no size advantage between having one huge tank, or a whole bunch of little ones. (not that this is *not* the case in stock for RCS tanks, it's better in the game to have 2x FL-R10 than one FL-R25, which is pretty daft, but given what RCS is used for that doesn't matter too much). 
 
 Since rocketry is really about trying to get mass into orbit, then the better mass efficiency you have the better the part. While it doesn't matter too much when the tank is full (since the thrust / wt ratio is dominated by the mass of the fuel) when the tank runs close to empty the dry mass of the tank *does* matter a huge amount. If you don't believe me, attach a light command pod to an SRB and fiddle with the dryDensity a bit. See what a change it makes to the final altitude (I'll give you the hint: heaps!).
 
