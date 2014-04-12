@@ -30,3 +30,4 @@ Since rocketry is really about trying to get mass into orbit, then the better ma
 ## How I calculate volumes:
 Most tanks are cylinders. You can eyeball the diameter of the part in the VAB (it's either 0.625, 1.25, or 2.5). You can figure out the length by looking in the config file at the location of node_stack_top and node_stack_bottom, taking into account scale and rescaleFactor. Then you just need to use your formula for volume of a cylinder V = pi * (d/2)^2 * h
 
+You can't do that trick with some tanks (like side-mount ones) cos there's no stack nodes. Easiest way the is to just put a stretchy next to it and try and get a close approximation to the shape and volume.
