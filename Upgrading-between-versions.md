@@ -7,8 +7,8 @@ Save games include any missions post-launch. All the currently flying ships are 
 Ships are stored in `Saves/<name>/Ships/*.craft` and under the `Saves/<name>/Subassemblies` for sub-assemblies.
 
 ## FAQ
-* /But couldn't this be done automatically?/  Yes it probably could, if someone wants to contribute the code, go for it!
-* /What happens if I don't do this?/ KSP will mess up your ships in flight. You can of course build new ships.
+* _But couldn't this be done automatically?_  Yes it probably could, if someone wants to contribute the code, go for it!
+* _What happens if I don't do this?_ KSP will mess up your ships in flight. You can of course build new ships.
 
 # 0.9.1 -> 0.9.2
 
