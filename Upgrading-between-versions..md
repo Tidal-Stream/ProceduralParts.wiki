@@ -11,3 +11,11 @@ I did have a play around with automatic module adding, but this was a bit of a f
 
 Basically you need to search for sections of config file like this:
 
+````
+MODULE
+{
+    name = PartMessageManager
+}
+````
+
+And remove it.
