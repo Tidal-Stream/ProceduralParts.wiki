@@ -6,6 +6,7 @@ This documents the commonly tweakable parameters for the modules.
 ## Bell scaling
 
 bellScaling = sqrt(thrust) / sqrt(thrustScaleFactor)
+
 finalChokeDiameter = (bellChokeDiameter / 2) * bellScaling
 
 The bell scale scales with the square root of the thrust. There was discussion about the ideal scaling law and that's what came up. This makes physical sense because you'd expect a constant ideal area-of-the-end-of-the-bell / thrust ratio (ie: constant pressure at the end of the bell) for increasing thrust. 
