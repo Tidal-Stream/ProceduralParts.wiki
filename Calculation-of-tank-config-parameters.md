@@ -1,4 +1,4 @@
-Take a look at this spreadsheet: https://github.com/Swamp-Ig/ProceduralParts/blob/master/Source/StockParts.xlsx
+Take a look at this spreadsheet: https://github.com/Tidal-Stream/ProceduralParts/blob/master/Source/CalcsAndModels/StockParts.xlsx
 
 That's what I've used to do all the calculations.
 
